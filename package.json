@@ -37,7 +37,7 @@
     ]
   },
   "dependencies": {
-    "@fastify/static": "10.1.12",
+    "@fastify/static": "11.0.0",
     "@nanogiants/nestjs-swagger-api-exception-decorator": "1.7.4",
     "@nestjs/common": "11.2.11",
     "@nestjs/config": "12.1.1",
