@@ -1,4 +1,4 @@
-ARG VERSION=24.22.3-alpine
+ARG VERSION=24.23.0-alpine
 FROM node:${VERSION} AS build
 
 WORKDIR /app
